@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>크립티드 도우미</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0f3035">
+<meta name="description" content="보드게임 크립티드용 비공식 세팅 도우미">
+<link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=IBM+Plex+Sans+KR:wght@400;600&display=swap"><link rel="stylesheet" href="style.css"></head>
+<body><div class="wrap">
+<header><h1>크립티드 도우미</h1><a href="icons.html" target="_blank" rel="noopener">아이콘 설명</a></header>
+<p id="msg" role="status"></p>
+<main id="home" hidden>
+<svg class="hero" id="hero" viewBox="-30 -30 330 86" aria-hidden="true"></svg>
+<button id="resume" style="width:100%;margin-bottom:18px" hidden>하던 게임으로 돌아가기</button>
+<fieldset><legend>인원</legend><div class="seg" id="ns"></div></fieldset>
+<fieldset><legend>모드</legend><div class="seg"><label><input type="radio" name="m" value="B" checked><span>기본</span></label><label><input type="radio" name="m" value="A"><span>고급</span></label></div></fieldset>
+<p class="soft">고급은 검은색 구조물과 부정형 단서("~가 아니다")를 더합니다. 2인은 단서를 두 개씩 받습니다.</p>
+<button class="main" id="new">게임 만들고 QR 띄우기</button>
+<button id="pass" style="width:100%">기기 하나로 돌려 보기</button>
+<p class="soft" style="margin-top:28px">크립티드를 가지고 있는 분을 위한 비공식 팬 도구이며 Osprey Games와 관련이 없습니다. 게임 디자인: Hal Duncan, Ruth Veevers. <a href="box.html">상자에 넣을 QR</a></p>
+</main>
+<main id="game" hidden><div class="side">
+<section class="invite" id="invite" hidden></section>
+<section class="me" id="me"></section>
+<section><div class="row"><button id="hint">공용 힌트</button><button id="answer">정답 공개</button></div>
+<div class="row" style="margin-top:8px"><button id="showqr" hidden>초대 QR 다시 보기</button><button id="again">새 게임</button></div></section>
+</div><section aria-label="게임 맵"><div id="spin"></div><svg id="map" role="img" aria-label="크립티드 맵"></svg><div class="key" id="key"></div>
+<p class="soft" id="note"></p></section></main>
+</div><dialog id="dlg" aria-labelledby="dt"><h2 id="dt"></h2><div id="dbody"></div><div class="row" id="dbtn"></div></dialog>
+<script type="module" src="app.js"></script></body></html>

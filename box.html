@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>상자에 넣을 QR</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0f3035">
+<meta name="description" content="보드게임 크립티드용 비공식 세팅 도우미">
+<link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=IBM+Plex+Sans+KR:wght@400;600&display=swap"><link rel="stylesheet" href="style.css"></head>
+<body><main class="wrap" style="max-width:560px"><header class="noprint"><h1>상자에 넣을 QR</h1><a href="./">처음으로</a></header>
+<div style="background:#fff;color:#000;border:1px dashed #888;border-radius:10px;padding:18px;width:min(100%,300px);margin:auto;text-align:center"><h2>크립티드 도우미</h2><div id="q"></div><p style="font-size:14px">한 명이 게임을 만들고, 나머지는<br>그 화면의 QR을 찍으세요.</p><p id="u" style="font-size:13px;overflow-wrap:anywhere;margin-top:6px"></p></div>
+<div class="noprint" style="margin-top:20px"><p class="soft" id="note">인쇄하기 전에 휴대폰으로 한 번 찍어 보세요.</p><button class="main" id="p" style="width:100%;margin-top:12px">인쇄하기</button></div>
+</main><script type="module">
+import{qrSvg}from'./art.js';const u=location.origin+'/';
+document.getElementById('q').innerHTML=qrSvg(u);document.getElementById('u').textContent=u;document.getElementById('p').onclick=()=>print();
+if(/-git-|-[a-z0-9]{9}-/.test(location.hostname))document.getElementById('note').textContent='지금 주소는 임시 미리보기 주소일 수 있습니다. Vercel의 대표 주소(이름.vercel.app)에서 이 페이지를 열어 인쇄하세요.';
+</script></body></html>

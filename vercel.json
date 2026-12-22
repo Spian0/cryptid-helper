@@ -1,0 +1,4 @@
+{
+  "crons": [{ "path": "/api/ping", "schedule": "0 18 * * *" }],
+  "headers": [{ "source": "/(.*)\\.(js|css|html)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }] }]
+}
